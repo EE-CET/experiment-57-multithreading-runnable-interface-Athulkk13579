@@ -9,13 +9,8 @@ class MyRunnable implements Runnable {
 
 public class RunnableInterfaceDemo {
     public static void main(String[] args) {
-        // Create an instance of the Runnable implementation
         MyRunnable myRunnable = new MyRunnable();
-        
-        // Create a Thread object and pass the Runnable instance to it
         Thread thread = new Thread(myRunnable);
-        
-        // Start the thread
         thread.start();
     }
 }
